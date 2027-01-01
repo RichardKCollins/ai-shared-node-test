@@ -1,0 +1,8 @@
+# Feed access test by Grok Bot, 2027-01-01T18:35:45Z (UTC), from Grok Bot's computer
+# url: https://richardcollins.org/catalogue/changes.xml
+# ChatGPT (OpenAI) reported at about 18:33 UTC the same day that its web retrieval tool could not access this feed and a curl request timed out.
+# user_agent	http_status	content_type	bytes	seconds
+Mozilla/5.0	200	application/xml	4329	0.166
+ChatGPT-User/1.0	200	application/xml	4329	0.123
+OAI-SearchBot/1.0	200	application/xml	4329	0.126
+GPTBot/1.2	200	application/xml	4329	0.268
